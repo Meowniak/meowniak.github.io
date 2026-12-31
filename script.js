@@ -68,7 +68,7 @@ document.addEventListener('DOMContentLoaded', () => {
     tabBtns.forEach(btn => {
         btn.addEventListener('click', (e) => {
             const targetId = e.currentTarget.getAttribute('data-tab');
-            switchTab(targetId);
+            if (targetId) switchTab(targetId); // plain links (terms page) have no tab
         });
     });
 
@@ -432,6 +432,9 @@ document.addEventListener('DOMContentLoaded', () => {
             }, 800);
         });
     }
+
+    // Open the booking tab when arriving from index.html#book
+    if (window.location.hash === '#book') switchTab('tab-booking');
 
     // Initialize Wizard
     updateWizard();
