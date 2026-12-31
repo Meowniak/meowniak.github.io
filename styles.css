@@ -1690,3 +1690,13 @@ img[src*="MDP06104.webp"] {
     }
 }
 
+
+/* =========================================
+   Terms and Conditions page
+   ========================================= */
+.container.terms { max-width: 760px; padding-top: 5rem; padding-bottom: 2rem; }
+.terms h1 { font-size: 2.6rem; line-height: 1.2; }
+.terms h2 { font-size: 1.6rem; margin: 2.5rem 0 0.75rem; }
+.terms p { margin-bottom: 0.9rem; color: var(--text-secondary); }
+.terms p a { color: var(--accent-gold); text-decoration: underline; }
+.terms-date { font-size: 0.8rem; margin-top: 0.5rem; }
